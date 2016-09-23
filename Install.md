@@ -51,6 +51,8 @@ Never forget to set the $HIVE_HOME enviroment variable.
 
 8 - Type 'likwid-perfctr -a' and see if it works.
 
+If you need more information about Likwid, please visit the official wiki of the tool by clicking [here](https://github.com/RRZE-HPC/likwid/wiki).
+
 ### STEP 4: Install and configure PostgreSQL
 
 1 - Install postgreSQL
