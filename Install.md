@@ -1,22 +1,22 @@
 # Note
 
-SLK uses a few softwares that may be installed separately. The following section describes how to install all of them.
+SLK uses a few softwares that has to be installed separately. The following section describes how to install all of them.
 
 # Step by Step
 
 ### STEP 1: Install and Configure Hadoop
 
-All the tests has been made using Hadoop 0.20.2 with Java 7. It may present unexpected behavior with newer versions.
+All the tests has been made using Hadoop 0.20.2 with Java 7. SLK may present unexpected behavior with newer versions.
 Never forget to set the $HADOOP_HOME enviroment variable.
 
 ### STEP 2: Install and Configure Hive
 
-All the tests has been made using Hive 0.6.0. It may present unexpected behavior with newer versions.
+All the tests has been made using Hive 0.6.0. SLK may present unexpected behavior with newer versions.
 Never forget to set the $HIVE_HOME enviroment variable.
 
 ### STEP 3: Install and Configure Likwid
 
-**A modified release of Likwid 4 has been included on SLK package. Please, use this release or Salaak may not work.**
+**A modified release of Likwid 4 has been included on SLK package. Please, use this release or SLK may not work.**
 
 1 - Log as root
 
@@ -24,7 +24,7 @@ Never forget to set the $HIVE_HOME enviroment variable.
 
     $ modprobe msr
 
-3 - Enter on the Likwid directory (you can move the directory, if necessary)
+3 - Go to Likwid directory (you can move the directory, if necessary)
 
 4 - Make and install
 
@@ -50,7 +50,6 @@ Never forget to set the $HIVE_HOME enviroment variable.
 
 
 8 - Type 'likwid-perfctr -a' and see if it works.
-
 
 ### STEP 4: Install and configure PostgreSQL
 
