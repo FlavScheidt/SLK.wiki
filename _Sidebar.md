@@ -5,5 +5,5 @@
 [Usage](https://github.com/FlavScheidt/SLK/wiki/Usage) 
 
 [Web Interface](https://github.com/FlavScheidt/SLK/wiki/The-Web-Interface)
-* Energy Plots 
+* [Energy Plots](https://github.com/FlavScheidt/SLK/wiki/Energy-Plots)
 * Consumption Rankings
