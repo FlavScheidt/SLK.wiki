@@ -2,6 +2,12 @@ In order to collect the data about the consumption of resources of your queries,
 
 Note that SLK never collects any data without beeing called.
 
+# Video Demonstration
+
+You can find a video demonstration of the usage of SLK [here](https://www.youtube.com/watch?v=jakaQwm5GpM&feature=youtu.be).
+
+# Step by Step
+
 ## The Data
 
 Load your data to your Hadoop enviroment as usual.
