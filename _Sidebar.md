@@ -6,4 +6,4 @@
 
 [Web Interface](https://github.com/FlavScheidt/SLK/wiki/The-Web-Interface)
 * [Energy Plots](https://github.com/FlavScheidt/SLK/wiki/Energy-Plots)
-* Consumption Rankings
+* [Consumption Rankings](https://github.com/FlavScheidt/SLK/wiki/Consumption-Rankings)
