@@ -66,7 +66,7 @@ If you need more information about Likwid, please visit the official wiki of the
 ### STEP 5: Install and configure Apache Server and PHP5
 
 Apache server and PHP5 are nedeed to run the web interface.
-The web interface files can be found at SLK/src/www. You can either move the entire directory to your www localhost directory or either set your www localhost folder to the path given. Both must work.
+The web interface files can be found at SLK/src/www. You can either move the entire directory to your www localhost directory or either set your www localhost folder to the path given. Both solutions must work.
 
 ### STEP 6: Install and Configure SLK
 
